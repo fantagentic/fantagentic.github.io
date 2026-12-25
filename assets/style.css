@@ -49,6 +49,13 @@ section .sub{color:var(--muted);max-width:42em}
 .book h3{margin:16px 0 4px;font-size:19px}
 .book p{margin:0 0 14px;font-size:16px;color:var(--muted)}
 .book .btn{margin-top:auto;text-align:center;font-size:15px;padding:10px 14px}
+.book.wide{grid-column:span 2;flex-direction:row;align-items:center;gap:28px}
+.book.wide img{width:52%;box-shadow:none;border-radius:0}
+.bookinfo{flex:1}
+.bookinfo h3{margin:.1em 0 .1em;font-size:22px}
+.bookinfo p{margin:.8em 0 1em}
+.bookinfo .btns{margin-top:6px}
+.bookinfo .btn{margin-top:0}
 .book.soon{border-style:dashed;justify-content:center;text-align:center;min-height:300px}
 .tag{display:inline-block;font:600 12px "Avenir Next",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
@@ -57,6 +64,7 @@ ul.clean li{margin:.4em 0}
 footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
 @media(max-width:860px){
+  .book.wide{grid-column:auto;flex-direction:column}.book.wide img{width:100%}
   .hero .wrap,.two{grid-template-columns:1fr}
   .grid3,.books{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
