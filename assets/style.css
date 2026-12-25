@@ -71,3 +71,5 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   nav a{margin-left:12px}
 }
 @media(max-width:480px){.steps{grid-template-columns:1fr}body{font-size:17px}}
+#authors .grid3{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){#authors .grid3{grid-template-columns:1fr}}
