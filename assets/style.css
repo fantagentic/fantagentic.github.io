@@ -1,0 +1,66 @@
+:root{
+  --bg:#0b4f59; --bg2:#0e6f7c; --ink:#fff6e3; --muted:#bfe0dd;
+  --accent:#f28c28; --accent2:#5fd4c9; --card:rgba(255,246,227,.07); --line:rgba(255,246,227,.18);
+  --max:1040px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+a{color:var(--accent2)}
+a:hover{color:var(--accent)}
+h1,h2,h3,.sans{font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(11,79,89,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{font:700 20px "Avenir Next","Helvetica Neue",Arial,sans-serif;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--accent)}
+nav a{font:15px "Avenir Next","Helvetica Neue",Arial,sans-serif;color:var(--muted);text-decoration:none;margin-left:18px}
+nav a:hover{color:var(--ink)}
+nav a.lang{border:1px solid var(--line);border-radius:99px;padding:3px 12px;color:var(--ink)}
+.hero{background:radial-gradient(1200px 500px at 70% 0,var(--bg2),var(--bg));padding:72px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.kicker{font:600 13px "Avenir Next",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:.3em 0 .4em;font-weight:700}
+.hero p.lead{font-size:21px;color:var(--ink);max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;font:600 16px "Avenir Next",Arial,sans-serif;padding:12px 22px;border-radius:10px;text-decoration:none;background:var(--accent);color:#2b1700}
+.btn:hover{background:#ffa247;color:#2b1700}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink);color:var(--ink)}
+.hero svg{width:100%;height:auto;max-width:420px;justify-self:center}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,38px);margin:0 0 .5em;line-height:1.15}
+section .sub{color:var(--muted);max-width:42em}
+.definition{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:26px 30px;margin:28px 0;font-size:22px;line-height:1.55}
+.definition b{color:var(--accent)}
+.note{font-size:16px;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{margin:.2em 0 .4em;font-size:21px}
+.card .num{font:700 14px "Avenir Next",Arial,sans-serif;color:var(--accent);letter-spacing:.12em}
+.card p{margin:.3em 0 1em;font-size:17px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px;counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;font-size:16px;counter-increment:s}
+.steps div:before{content:counter(s);display:block;font:700 28px "Avenir Next",Arial,sans-serif;color:var(--accent);margin-bottom:4px}
+.steps b{display:block;font-family:"Avenir Next",Arial,sans-serif}
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}
+.book{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
+.book img{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.book h3{margin:16px 0 4px;font-size:19px}
+.book p{margin:0 0 14px;font-size:16px;color:var(--muted)}
+.book .btn{margin-top:auto;text-align:center;font-size:15px;padding:10px 14px}
+.book.soon{border-style:dashed;justify-content:center;text-align:center;min-height:300px}
+.tag{display:inline-block;font:600 12px "Avenir Next",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+ul.clean{padding-left:1.1em}
+ul.clean li{margin:.4em 0}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+@media(max-width:860px){
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .grid3,.books{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .hero svg{max-width:300px}
+  nav a{margin-left:12px}
+}
+@media(max-width:480px){.steps{grid-template-columns:1fr}body{font-size:17px}}
